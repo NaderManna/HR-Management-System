@@ -114,7 +114,7 @@ class Users extends BaseController
 
         $newName = $image->getRandomName();
 
-        $image->move(FCPATH . 'images', $newName);
+        $image->move(FCPATH . 'uploads/profiles', $newName);
 
         $data['profile_image'] = $newName;
     }
@@ -203,7 +203,7 @@ class Users extends BaseController
 
         $newName = $image->getRandomName();
 
-        $image->move(FCPATH . 'images', $newName);
+        $image->move(FCPATH . 'uploads/profiles', $newName);
 
         $data['profile_image'] = $newName;
     }
