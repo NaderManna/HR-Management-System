@@ -1,0 +1,37 @@
+# Environment settings (copy `env` to `.env` locally)
+.env
+
+# Composer dependencies
+/vendor/
+
+# Runtime files: sessions, logs, cache, debug toolbar, uploads
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+# Profile photos uploaded by users
+/public/uploads/profiles/*
+!/public/uploads/profiles/index.html
+/public/images/*
+!/public/images/default-profile.jpg
+
+# Tests and tooling output
+/phpunit.xml
+/build/
+.phpunit.result.cache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+*.swp
